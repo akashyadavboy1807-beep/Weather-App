@@ -58,3 +58,29 @@
     align-items: center;
     flex-direction: column;
 }
+
+@media (max-width: 900px) {
+    
+    #h {
+        font-size: 4vh; 
+        padding: 10px;
+    }
+
+    .Entry input {
+        width: 80%; 
+        font-size: 2.5vh;
+        padding: 15px;
+    }
+
+    .Entry button {
+        width: 40%; 
+        height: auto; /* Taaki dabbe jaisa na pichak jaye */
+        font-size: 2vh;
+        padding: 12px;
+    }
+    
+    .Details {
+        gap: 15px;
+        text-align: center;
+    }
+}
