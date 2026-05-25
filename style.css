@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: cornflowerblue;
+    color: white;
+}
+
+#h{
+    font-size: 7vh;
+    text-align: center;
+    padding-top: 20px;
+    background-color: cornflowerblue;
+    color: white;
+}
+
+.Entry{
+    height: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.Entry input{
+    height: 5%;
+    width: 25%;
+    padding: 20px;
+    font-size: 3vh;
+}
+
+.Entry button{
+    height: 10%;
+    width: 10%;
+    font-size: 2vh;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+}
+
+.Details{
+    height: 50%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
